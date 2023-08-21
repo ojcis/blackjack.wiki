@@ -1,4 +1,1 @@
-![blackjack-table](https://github.com/ojcis/blackjack/assets/112757458/e03ce0d7-a4a7-4420-a7e8-443a60f8f873)
-
-
-
+![blackjack-table](https://github.com/ojcis/blackjack/assets/112757458/e6354f1a-052f-44fa-8486-84d6f8b8fcaa)
